@@ -1,0 +1,6 @@
+O que é o ReadMe
+
+O ReadMe é um arquivo no formato md (MarkDown) que é utilizado para que possamos "vender" o nosso projeto daquele repositório.
+O ReadMe tem como objetivo fornecer as principais informações do nosso repositório, nele devemos ter, por exemplo, o que o nosso código faz, 
+qual é a estrutura do projeto, entre outros pontos para que fique claro nessa "breve introdução" quais são as principais características do
+projeto.
