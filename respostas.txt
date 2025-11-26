@@ -6,3 +6,8 @@ Qual o comando do Git para remover um ficheiro da área de Staging?
 O comando é o reset, o qual existem diversas modos de uso, como por exemplo o --soft ou o --hard
 Para realizarmos o reset de um ficheiro e as alterações serem mantidas devemos apenas colocar o  comando git reset 
 (para tudo o que esta em staging) ou git reset [ficheiro] (para remover um específico)
+
+O que faz o comando git clean -f -d?
+O o comando cleam remove arquivos que estão como untracked do local de trabalho, quando colocamos o -f, 
+estamos querendo forçar para limpar arquivos e diretórios que não são utilizados e o -d faz com que não tenhamos
+que especificar caminhos para a limpeza.
