@@ -1,1 +1,3 @@
 Os Sistemas de controlo de Versões centralizados tem a desvantagem de ser mais pesado pois manda os ficheiros todos para o repositório local, ocupando assim mais memória, e também no caso de uma havaria no servidor, e o servidor for a baixo, não será possível trabalhar com os colegas pois os colegas nao iram poder ver as mudanças que fez e nem você vai poder ver o que eles mudaram no projeto.
+
+Os príncipais componentes do Git é os: Working Directory, Staging Area e o Repositório Local.
